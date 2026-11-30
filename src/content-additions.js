@@ -17,11 +17,9 @@
     productCards[1]?.querySelector('.text-link')?.insertAdjacentHTML('beforebegin', '<div class="product-focus"><span>Journey history</span><span>Trip details</span><span>Alerts</span><span>Analytics</span></div>');
   }
 
-  if (page === 'vision' || page === 'contact') {
+  if (page === 'vision') {
     const hero = main.querySelector('.page-hero');
-    const media = page === 'vision'
-      ? { src:'assets/vision-hero.jpg', alt:'Vehicles travelling along a city road at night, representing clearer visibility of everyday mobility' }
-      : { src:'assets/contact-hero.jpg', alt:'Fleet operations manager overlooking a vehicle depot while planning with a tablet' };
+    const media = { src:'assets/vision-hero.jpg', alt:'Vehicles travelling along a city road at night, representing clearer visibility of everyday mobility' };
     hero?.classList.add('has-media');
     hero?.querySelector('.container')?.insertAdjacentHTML('beforeend', `<figure class="hero-media"><img src="${media.src}" alt="${media.alt}" width="1200" height="800" loading="eager" decoding="async"></figure>`);
   }
