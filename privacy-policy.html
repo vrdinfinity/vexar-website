@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#292929">
+  <meta name="description" content="How VexarDrive Technologies Private Limited collects, uses, stores, shares and protects personal information across vexartech.in, VexarGrid and VexarGo.">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=1">
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=1">
+  <title>Privacy Policy | VexarDrive Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <style>
+    /* ------------------------------------------------------------------
+       VexarDrive Privacy Policy page
+       Tokens, type and component styling mirror the vexartech.in site
+       (site.css / polish.css / responsive.css) so the page sits in the
+       same visual system. Self-contained: no JavaScript required.
+       ------------------------------------------------------------------ */
+    :root{
+      --blue:#0575ee;--blue-deep:#0758b5;--blue-soft:#eaf3ff;
+      --green:#1fd760;--green-deep:#007a3f;
+      --ink:#292929;--muted:#606060;--line:#dbdbdb;--paper:#f6f6f6;--dark:#292929;
+      --footer:#0e2336;
+      --radius:10px;
+      --page-gutter:clamp(16px,3.2vw,40px);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;overflow-x:clip}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;font-size:16px;line-height:1.6;overflow-x:clip;min-width:0;-webkit-font-smoothing:antialiased}
+    button,input{font:inherit}
+    a{color:inherit;text-decoration:none}
+    img,svg{max-width:100%}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:Manrope,Inter,Arial,sans-serif}
+    p{color:var(--muted)}
+    .container{width:min(100% - var(--page-gutter) - var(--page-gutter),1360px);margin-inline:auto}
+    .asset-icon{display:inline-block;width:18px;height:18px;flex:none;background-color:currentColor;-webkit-mask-image:var(--asset-icon);mask-image:var(--asset-icon);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain;vertical-align:middle}
+    .social-icon{display:inline-block;width:22px;height:22px;background:currentColor;-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat;vertical-align:middle}
+    :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+    .skip-link{position:absolute;left:16px;top:-80px;z-index:200;background:var(--blue);color:#fff;padding:12px 18px;border-radius:6px;font-weight:700;font-size:.9rem}
+    .skip-link:focus{top:16px}
+
+    /* ---------- Buttons ---------- */
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:52px;padding:0 24px;border:1px solid transparent;border-radius:6px;background:var(--blue);color:#fff;font-size:15px;font-weight:700;letter-spacing:0;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s}
+    .button:hover{background:var(--blue-deep);transform:translateY(-2px);box-shadow:0 10px 25px #0575ee2e}
+    .button:active{transform:translateY(0) scale(.98);box-shadow:none}
+    .button.light{background:#fff;color:var(--ink)}
+    .button.light:hover{background:var(--blue-soft)}
+    .button .asset-icon{transition:transform .2s}
+    .button:hover .asset-icon{transform:translate(3px,-3px)}
+
+    /* ---------- Header (floating glass bar, as on vexartech.in) ---------- */
+    .site-header{position:sticky;top:12px;z-index:100;width:min(calc(100% - 32px),1480px);height:72px;margin:12px auto 0;isolation:isolate;border:1px solid rgba(255,255,255,.88);border-radius:18px;background:#f9fcfff2;box-shadow:0 10px 30px #0c2a421f,0 2px 8px #0c2a420d,inset 0 1px #fffffff2,inset 0 -1px #ffffff61;-webkit-backdrop-filter:blur(30px) saturate(1.8);backdrop-filter:blur(30px) saturate(1.8)}
+    .nav-wrap{position:relative;z-index:1;height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px;width:min(100% - 40px,1360px);margin-inline:auto}
+    .brand{display:inline-flex;align-items:center;line-height:1;flex:none}
+    .brand img{display:block;width:130px;height:auto;max-width:none;margin-bottom:4px}
+    .nav-links{display:flex;align-items:center;justify-content:flex-end;gap:18px;margin-left:auto}
+    .nav-link{position:relative;display:inline-flex;align-items:center;min-height:44px;line-height:1;font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap;transition:color .2s;cursor:pointer}
+    .nav-link:hover,.nav-link.active{color:var(--blue)}
+    .nav-cta{min-height:44px;padding:0 20px;font-size:14px;color:#fff;margin-left:clamp(4px,1vw,14px)}
+    .nav-cta:hover{color:#fff}
+    .nav-dropdown{position:relative;display:flex;align-items:center}
+    .nav-dropdown-toggle{gap:7px;background:none;border:0;padding:0}
+    .nav-dropdown-toggle .nav-caret{width:16px;height:16px;transition:transform .2s}
+    .nav-dropdown:hover .nav-caret,.nav-dropdown:focus-within .nav-caret{transform:rotate(180deg)}
+    .nav-submenu{position:absolute;top:calc(100% + 10px);left:-21px;display:grid;grid-template-columns:1fr;width:330px;padding:9px;background:#fff;border:1px solid #e2e8ed;border-radius:10px;box-shadow:0 16px 42px #0d253724;opacity:0;visibility:hidden;transform:translateY(-7px);transition:opacity .2s,transform .2s,visibility .2s;z-index:110}
+    .nav-submenu:before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+    .nav-dropdown:hover .nav-submenu,.nav-dropdown:focus-within .nav-submenu{opacity:1;visibility:visible;transform:none}
+    .nav-submenu a{display:flex;align-items:center;gap:14px;min-height:106px;padding:6px 10px;border-radius:7px;color:var(--ink);text-align:left}
+    .nav-submenu a>span:last-child{display:flex;flex-direction:column;gap:1px}
+    .nav-submenu a:hover,.nav-submenu a:focus-visible{background:#ecf5ff;color:var(--blue-deep);outline:none}
+    .nav-submenu strong{font-size:13px;letter-spacing:.025em}
+    .nav-submenu small{font-size:12px;color:#607487}
+    .technology-logo-slot{display:grid;place-items:center;width:88px;height:88px;flex:none}
+    .technology-logo-slot img{display:block;width:88px;height:88px;object-fit:contain;border-radius:22%}
+
+    .nav-toggle{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+    .menu-toggle{display:none;position:relative;z-index:112;min-width:44px;min-height:44px;align-items:center;justify-content:center;color:#173044;cursor:pointer;border-radius:8px}
+    .menu-toggle .asset-icon{width:24px;height:24px}
+    .menu-toggle .icon-close{display:none}
+    .nav-toggle:checked ~ .menu-toggle .icon-open{display:none}
+    .nav-toggle:checked ~ .menu-toggle .icon-close{display:inline-block}
+    .nav-toggle:focus-visible ~ .menu-toggle{outline:3px solid var(--blue);outline-offset:2px}
+
+    /* ---------- Page hero ---------- */
+    .page-hero{position:relative;overflow:hidden;background:linear-gradient(140deg,#f9fcff,#eaf3fb);border-bottom:1px solid var(--line)}
+    .page-hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.24;background:linear-gradient(120deg,transparent 30%,rgba(5,117,238,.07) 47%,transparent 64%);background-size:250% 100%;animation:hero-sweep 12s linear infinite}
+    .page-hero-mark{position:absolute;right:-170px;top:-390px;width:750px;height:750px;border-radius:50%;border:1px solid rgba(5,117,238,.17);box-shadow:0 0 0 120px #0575ee07,0 0 0 240px #0575ee05;pointer-events:none;animation:mark-drift 16s ease-in-out infinite alternate}
+    .page-hero .container{position:relative;z-index:1;padding-top:84px;padding-bottom:84px}
+    .eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--blue-deep);text-transform:uppercase;font-size:.73rem;letter-spacing:.18em;font-weight:700;margin-bottom:25px}
+    .eyebrow:before{content:"";width:22px;height:2px;background:currentColor}
+    .page-hero h1{font-size:clamp(2.6rem,5vw,4.8rem);line-height:1.06;letter-spacing:-.055em;font-weight:800;margin-bottom:22px;text-wrap:balance;animation:hero-enter 1.1s .1s both cubic-bezier(.16,.7,.2,1)}
+    .page-hero .lead{font-size:clamp(1.08rem,1.8vw,1.35rem);line-height:1.62;max-width:720px;margin-bottom:30px;animation:hero-enter 1.1s .25s both cubic-bezier(.16,.7,.2,1)}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:10px;animation:hero-enter 1.1s .4s both cubic-bezier(.16,.7,.2,1)}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#4c6173;background:#ffffffad}
+    .pill .dot{width:7px;height:7px;background:var(--green);border-radius:50%}
+    @keyframes hero-sweep{from{background-position:130% 0}to{background-position:-130% 0}}
+    @keyframes mark-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-26px,18px,0)}}
+    @keyframes hero-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+    /* ---------- Policy layout ---------- */
+    .policy-wrap{padding:64px 0 96px}
+    .policy-layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:start}
+    .policy-layout>*,.policy-main{min-width:0}
+
+    .toc{position:sticky;top:108px;max-height:calc(100vh - 132px);overflow:auto;overscroll-behavior:contain;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 14px 14px;scrollbar-width:thin}
+    .toc-title{margin:0 8px 14px;padding:0}
+    .toc-title.eyebrow{margin-bottom:14px;font-size:.68rem}
+    .toc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+    .toc a{display:flex;gap:12px;align-items:baseline;padding:8px 10px;border-radius:7px;font-size:.88rem;font-weight:500;line-height:1.4;color:#45586a;transition:background .2s,color .2s}
+    .toc a span{flex:none;min-width:1.5em;font:800 .7rem Manrope,sans-serif;letter-spacing:.1em;color:var(--blue)}
+    .toc a:hover,.toc a:focus-visible{background:#ecf5ff;color:var(--blue-deep);outline:none}
+
+    .toc-mobile{display:none;background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:24px}
+    .toc-mobile summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:16px 20px;font:700 1rem Manrope,sans-serif}
+    .toc-mobile summary::-webkit-details-marker{display:none}
+    .toc-mobile summary:after{content:"+";font:400 1.6rem Inter,sans-serif;color:var(--blue);line-height:1}
+    .toc-mobile[open] summary:after{content:"\2212"}
+    .toc-mobile ol{list-style:none;margin:0;padding:0 10px 12px;display:grid;gap:2px;border-top:1px solid var(--line);padding-top:10px}
+    .toc-mobile a{display:flex;gap:12px;align-items:baseline;padding:10px;border-radius:7px;font-size:.92rem;font-weight:500;color:#45586a}
+    .toc-mobile a span{flex:none;min-width:1.5em;font:800 .7rem Manrope,sans-serif;letter-spacing:.1em;color:var(--blue)}
+    .toc-mobile a:hover{background:#ecf5ff;color:var(--blue-deep)}
+
+    .policy-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(24px,4.4vw,60px);box-shadow:0 15px 55px #1129440f}
+    .policy-section{scroll-margin-top:108px;padding:44px 0;border-top:1px solid var(--line)}
+    .policy-section:first-child{border-top:0;padding-top:0}
+    .policy-section:last-child{padding-bottom:0}
+    .policy-section h2{display:flex;align-items:baseline;gap:16px;font-size:clamp(1.55rem,2.5vw,2.1rem);line-height:1.18;letter-spacing:-.045em;font-weight:800;margin-bottom:22px;text-wrap:balance}
+    .sec-num{flex:none;font:800 .74rem Manrope,sans-serif;letter-spacing:.12em;color:var(--blue-deep);background:var(--blue-soft);border-radius:6px;padding:5px 9px;transform:translateY(-.25em)}
+    .policy-section h3{scroll-margin-top:108px;font-size:1.2rem;line-height:1.3;letter-spacing:-.025em;font-weight:800;margin:34px 0 12px}
+    .policy-section h3 span{margin-left:2px}
+    .policy-section p,.policy-section li{font-size:1.02rem;line-height:1.78}
+    .policy-section p{margin-bottom:16px;max-width:78ch}
+    .policy-section p:last-child{margin-bottom:0}
+    .policy-section ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:9px;max-width:78ch}
+    .policy-section li{position:relative;padding-left:26px;color:var(--muted)}
+    .policy-section li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #0575ee1a}
+    .policy-section strong{color:var(--ink);font-weight:700}
+    .policy-section p:has(>strong:only-child){margin-top:26px;color:var(--ink)}
+    .policy-section p a,.policy-section li a{color:var(--blue-deep);font-weight:600;text-decoration:underline;text-decoration-color:#0575ee66;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s;overflow-wrap:anywhere}
+    .policy-section p a:hover,.policy-section li a:hover{color:var(--blue);text-decoration-color:currentColor}
+
+    /* ---------- Closing call-out ---------- */
+    .cta-panel{position:relative;overflow:hidden;margin-top:48px;background:linear-gradient(135deg,#0753a4,#0575ee 65%,#389cff);color:#fff;border-radius:16px;padding:clamp(30px,5vw,60px);display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+    .cta-panel:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.2);border-radius:50%;right:110px;top:-250px;pointer-events:none}
+    .cta-panel>*{position:relative;z-index:1}
+    .cta-panel h2{font-size:clamp(1.7rem,3vw,2.6rem);line-height:1.12;letter-spacing:-.05em;font-weight:800;color:#fff;margin:0 0 12px;max-width:640px}
+    .cta-panel p{color:#d8eaff;max-width:600px;margin:0}
+
+    /* ---------- Footer ---------- */
+    .site-footer{background:var(--footer);color:#fff;padding:58px 0 26px}
+    .footer-main{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,42px);padding-bottom:48px}
+    .footer-main>div{min-width:0}
+    .footer-main>div:first-child{grid-column:1/-1}
+    .site-footer .brand img{width:150px;margin:0;filter:brightness(0) invert(1)}
+    .footer-title{font:800 .76rem Manrope,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#85c2fb;margin-bottom:20px}
+    .footer-links{display:grid;gap:12px}
+    .footer-links a{font-size:.87rem;color:#cbd7e0;transition:color .2s,transform .2s;overflow-wrap:anywhere}
+    .footer-links a:hover,.footer-links a[aria-current]{color:#fff}
+    .footer-links:not(.footer-social) a:hover{transform:translate(3px)}
+    .footer-links.footer-social{display:flex;align-items:center;gap:22px}
+    .footer-links.footer-social a{display:inline-flex;align-items:center;justify-content:center;opacity:.85;transition:opacity .2s,transform .2s}
+    .footer-links.footer-social a:hover{opacity:1;transform:translateY(-2px)}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:24px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:.72rem;color:#9cb0bf}
+
+    /* ---------- Responsive ---------- */
+    @media (max-width:1180px){
+      .policy-layout{grid-template-columns:260px minmax(0,1fr);gap:36px}
+    }
+    @media (max-width:1000px){
+      .site-header{width:calc(100% - 20px);height:68px;margin-top:8px;top:8px;border-radius:16px}
+      .brand img{width:112px;margin-bottom:3px}
+      .nav-wrap{width:calc(100% - 32px);gap:16px}
+      .menu-toggle{display:inline-flex}
+      .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;width:100%;max-height:calc(100vh - 88px);max-height:calc(100dvh - 88px);overflow-y:auto;overscroll-behavior:contain;padding:16px 16px 22px;background:#fffffff5;border:1px solid rgba(210,226,238,.84);border-radius:16px;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:0 18px 35px #0c273c21;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;margin-left:0}
+      .nav-toggle:checked ~ .nav-links{display:flex}
+      .nav-links>.nav-link,.nav-dropdown-toggle{width:100%;padding:12px 8px;font-size:16px}
+      .nav-dropdown{display:block}
+      .nav-dropdown-toggle{justify-content:space-between;min-height:48px;cursor:default}
+      .nav-dropdown-toggle .nav-caret{display:none}
+      .nav-submenu{position:static;left:auto;width:100%;display:grid;padding:0;border:0;border-radius:0;box-shadow:none;opacity:1;visibility:visible;transform:none}
+      .nav-submenu:before{display:none}
+      .nav-submenu a{min-height:86px;gap:12px}
+      .technology-logo-slot,.technology-logo-slot img{width:70px;height:70px}
+      .nav-cta{align-self:flex-start;margin:14px 8px 4px;font-size:15px}
+
+      .page-hero .container{padding-block:64px}
+      .policy-wrap{padding:36px 0 72px}
+      .policy-layout{grid-template-columns:minmax(0,1fr);gap:0}
+      .toc{display:none}
+      .toc-mobile{display:block}
+      .footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;padding-bottom:35px}
+      .site-footer{padding-top:48px}
+    }
+    @media (max-width:640px){
+      .page-hero h1{font-size:2.45rem}
+      .page-hero .container{padding-block:56px}
+      .policy-section{padding:34px 0}
+      .policy-section h2{gap:12px}
+      .policy-section p,.policy-section li{font-size:1rem;line-height:1.72}
+      .cta-panel{grid-template-columns:1fr}
+      .cta-panel .button{width:100%}
+      .footer-main{grid-template-columns:minmax(0,1fr);gap:24px}
+      .footer-main>div:first-child{grid-column:auto}
+      .footer-title{margin-bottom:10px}
+      .footer-links{gap:8px}
+      .footer-bottom{flex-direction:column;align-items:flex-start;gap:12px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*:before,*:after{transition:none!important;animation:none!important}
+    }
+    @media print{
+      body{background:#fff}
+      .site-header,.toc,.toc-mobile,.cta-panel,.site-footer,.skip-link,.page-hero-mark{display:none!important}
+      .page-hero{background:none;border:0}
+      .page-hero .container{padding-block:0 24px}
+      .policy-wrap{padding:0}
+      .policy-card{border:0;box-shadow:none;padding:0}
+      .policy-section{break-inside:auto;padding:24px 0}
+      .policy-section h2,.policy-section h3{break-after:avoid}
+      p,li{color:#000}
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-mark" aria-hidden="true"></div>
+      <div class="container">
+        <div class="eyebrow">Legal</div>
+        <h1>Privacy Policy</h1>
+        <p class="lead">VexarDrive Technologies Private Limited</p>
+        <div class="hero-meta">
+          <span class="pill"><span class="dot"></span>Effective Date: <time datetime="2026-12-03">03.12.2026</time></span>
+          <span class="pill"><span class="dot"></span>Last Updated: <time datetime="2026-12-03">03.12.2026</time></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="policy-wrap">
+      <div class="container policy-layout">
+        <details class="toc-mobile">
+          <summary>Contents</summary>
+          <ol>
+<li><a href="#s1"><span>01</span>Introduction</a></li>
+<li><a href="#s2"><span>02</span>Scope and Applicability</a></li>
+<li><a href="#s3"><span>03</span>Information We Collect</a></li>
+<li><a href="#s4"><span>04</span>VexarGrid: Fleet and Operational Information</a></li>
+<li><a href="#s5"><span>05</span>VexarGo: Personal Mobility Information</a></li>
+<li><a href="#s6"><span>06</span>Responsibility for Personal Data Processing</a></li>
+<li><a href="#s7"><span>07</span>How We Use Personal Information</a></li>
+<li><a href="#s8"><span>08</span>Lawful Basis for Processing</a></li>
+<li><a href="#s9"><span>09</span>Device Permissions and Location Controls</a></li>
+<li><a href="#s10"><span>10</span>Data Analytics and Automated Processing</a></li>
+<li><a href="#s11"><span>11</span>Sharing and Disclosure of Information</a></li>
+<li><a href="#s12"><span>12</span>Publicly Shared Information</a></li>
+<li><a href="#s13"><span>13</span>Data Security</a></li>
+<li><a href="#s14"><span>14</span>Data Retention</a></li>
+<li><a href="#s15"><span>15</span>Account Deletion and Personal Data Erasure</a></li>
+<li><a href="#s16"><span>16</span>Privacy Rights and User Choices</a></li>
+<li><a href="#s17"><span>17</span>Consent and Withdrawal</a></li>
+<li><a href="#s18"><span>18</span>Cookies and Website Analytics</a></li>
+<li><a href="#s19"><span>19</span>Communications and Notifications</a></li>
+<li><a href="#s20"><span>20</span>Children&#x27;s Privacy</a></li>
+<li><a href="#s21"><span>21</span>International Data Processing and Transfers</a></li>
+<li><a href="#s22"><span>22</span>Third-Party Websites and Services</a></li>
+<li><a href="#s23"><span>23</span>Data Breaches and Security Incidents</a></li>
+<li><a href="#s24"><span>24</span>Privacy Complaints and Grievance Redressal</a></li>
+<li><a href="#s25"><span>25</span>Changes to This Privacy Policy</a></li>
+<li><a href="#s26"><span>26</span>Contact Information</a></li>
+<li><a href="#s27"><span>27</span>Applicable Law</a></li>
+          </ol>
+        </details>
+
+        <aside class="toc" aria-label="Table of contents">
+          <div class="eyebrow toc-title">Contents</div>
+          <ol>
+<li><a href="#s1"><span>01</span>Introduction</a></li>
+<li><a href="#s2"><span>02</span>Scope and Applicability</a></li>
+<li><a href="#s3"><span>03</span>Information We Collect</a></li>
+<li><a href="#s4"><span>04</span>VexarGrid: Fleet and Operational Information</a></li>
+<li><a href="#s5"><span>05</span>VexarGo: Personal Mobility Information</a></li>
+<li><a href="#s6"><span>06</span>Responsibility for Personal Data Processing</a></li>
+<li><a href="#s7"><span>07</span>How We Use Personal Information</a></li>
+<li><a href="#s8"><span>08</span>Lawful Basis for Processing</a></li>
+<li><a href="#s9"><span>09</span>Device Permissions and Location Controls</a></li>
+<li><a href="#s10"><span>10</span>Data Analytics and Automated Processing</a></li>
+<li><a href="#s11"><span>11</span>Sharing and Disclosure of Information</a></li>
+<li><a href="#s12"><span>12</span>Publicly Shared Information</a></li>
+<li><a href="#s13"><span>13</span>Data Security</a></li>
+<li><a href="#s14"><span>14</span>Data Retention</a></li>
+<li><a href="#s15"><span>15</span>Account Deletion and Personal Data Erasure</a></li>
+<li><a href="#s16"><span>16</span>Privacy Rights and User Choices</a></li>
+<li><a href="#s17"><span>17</span>Consent and Withdrawal</a></li>
+<li><a href="#s18"><span>18</span>Cookies and Website Analytics</a></li>
+<li><a href="#s19"><span>19</span>Communications and Notifications</a></li>
+<li><a href="#s20"><span>20</span>Children&#x27;s Privacy</a></li>
+<li><a href="#s21"><span>21</span>International Data Processing and Transfers</a></li>
+<li><a href="#s22"><span>22</span>Third-Party Websites and Services</a></li>
+<li><a href="#s23"><span>23</span>Data Breaches and Security Incidents</a></li>
+<li><a href="#s24"><span>24</span>Privacy Complaints and Grievance Redressal</a></li>
+<li><a href="#s25"><span>25</span>Changes to This Privacy Policy</a></li>
+<li><a href="#s26"><span>26</span>Contact Information</a></li>
+<li><a href="#s27"><span>27</span>Applicable Law</a></li>
+          </ol>
+        </aside>
+
+        <div class="policy-main">
+          <article class="policy-card">
+<section class="policy-section" id="s1" aria-labelledby="h-s1">
+<h2 id="h-s1"><span class="sec-num">01</span><span>Introduction</span></h2>
+<p>VexarDrive Technologies Private Limited ("VexarDrive", "Company", "we", "us", or "our") is a mobility technology company providing connected mobility solutions, fleet intelligence services and personal mobility applications.</p>
+<p>We respect the privacy of individuals who interact with our website, products and services and are committed to protecting personal information in accordance with applicable laws.</p>
+<p>This Privacy Policy explains how we collect, use, process, store, disclose, retain and protect personal information across the VexarDrive ecosystem.</p>
+<p>This Policy covers:</p>
+<ul>
+<li><strong>VexarDrive:</strong> Our corporate website, business communications, enquiries and related services.</li>
+<li><strong>VexarGrid:</strong> Our business-to-business fleet intelligence and operations platform.</li>
+<li><strong>VexarGo:</strong> Our personal mobility companion application, including journey recording, mobility insights and supported community activities.</li>
+</ul>
+<p>The information we process depends on the products, features and services an individual uses.</p>
+<p>Certain products or features described in this Policy may not yet be publicly available. Their inclusion does not indicate that they are currently operational or collecting personal information.</p>
+<p>Where applicable law requires additional notices or consent for a particular processing activity, we will provide them through the relevant website, application or other appropriate channel.</p>
+<p>This Policy should be read alongside any applicable product-specific privacy notices, Terms of Service and contractual agreements.</p>
+</section>
+<section class="policy-section" id="s2" aria-labelledby="h-s2">
+<h2 id="h-s2"><span class="sec-num">02</span><span>Scope and Applicability</span></h2>
+<p>This Privacy Policy applies to:</p>
+<ul>
+<li>Visitors to our official website, <a href="https://vexartech.in" rel="noopener">https://vexartech.in</a>.</li>
+<li>Individuals contacting VexarDrive through enquiries, demonstrations or business communications.</li>
+<li>VexarGrid business clients and their authorised representatives.</li>
+<li>Drivers, employees, fleet managers and other individuals whose information is processed through VexarGrid.</li>
+<li>Individuals using VexarGo and its supported features.</li>
+<li>Individuals participating in applicable challenges, leaderboards, achievements or community activities.</li>
+<li>Individuals contacting our support, security or privacy teams.</li>
+</ul>
+<p>VexarDrive's responsibilities may differ depending on whether we process information independently or on behalf of a business client.</p>
+<p>These distinctions are explained in <a href="#s6">Section 6</a>.</p>
+</section>
+<section class="policy-section" id="s3" aria-labelledby="h-s3">
+<h2 id="h-s3"><span class="sec-num">03</span><span>Information We Collect</span></h2>
+<p>We collect personal information that is necessary, relevant or appropriately authorised for the provision, operation, security and improvement of our services.</p>
+<p>The categories below apply only where the relevant information is collected through an available feature or processing activity.</p>
+<h3 id="s3-1">3.1. <span>Personal and Account Information</span></h3>
+<p>Depending on the service, we may collect:</p>
+<ul>
+<li>Full name.</li>
+<li>Username or display name.</li>
+<li>Email address.</li>
+<li>Phone number.</li>
+<li>Profile photograph or avatar.</li>
+<li>Account identifiers.</li>
+<li>Authentication information.</li>
+<li>Organisation or company affiliation.</li>
+<li>User roles and access permissions.</li>
+<li>Account preferences and settings.</li>
+<li>Information voluntarily submitted through forms or communications.</li>
+</ul>
+<p>Authentication information is handled through appropriate security measures.</p>
+<h3 id="s3-2">3.2. <span>Location and Journey Information</span></h3>
+<p>Certain VexarGrid and VexarGo functions require location and journey-related information.</p>
+<p>Depending on the enabled service and applicable permissions, this may include:</p>
+<ul>
+<li>Precise or approximate geographic location.</li>
+<li>Location timestamps.</li>
+<li>Journey origins and destinations.</li>
+<li>Travel routes and movement history.</li>
+<li>Distance travelled.</li>
+<li>Journey duration.</li>
+<li>Speed or pace.</li>
+<li>Travel or transport mode.</li>
+<li>Stops and movement activity.</li>
+<li>Historical journey records.</li>
+<li>Location accuracy and related technical information.</li>
+</ul>
+<p>Location information may be collected while an application is actively used and, where necessary for an authorised feature, while it operates in the background.</p>
+<p>Precise location and movement records may identify an individual directly or indirectly, even when names or other direct identifiers have been removed.</p>
+<p>We treat such records as personal information whenever identification remains reasonably possible.</p>
+<h3 id="s3-3">3.3. <span>Device and Technical Information</span></h3>
+<p>We may collect technical information relevant to service operation, performance and security, including:</p>
+<ul>
+<li>Device type and operating system.</li>
+<li>Browser and application version.</li>
+<li>IP address.</li>
+<li>Device and session identifiers.</li>
+<li>Network and connectivity information.</li>
+<li>Application activity.</li>
+<li>Security and authentication events.</li>
+<li>Error reports and diagnostic information.</li>
+<li>Location, motion or device-sensor information where necessary for enabled functionality.</li>
+</ul>
+<p>We seek to limit technical information collection to what is reasonably necessary for the relevant purposes.</p>
+<h3 id="s3-4">3.4. <span>User-Submitted Information</span></h3>
+<p>Users and business clients may voluntarily submit information through supported features, including:</p>
+<ul>
+<li>Profile details.</li>
+<li>Journey notes.</li>
+<li>Operational records.</li>
+<li>Incident descriptions.</li>
+<li>Photographs and attachments.</li>
+<li>Community contributions.</li>
+<li>Support requests.</li>
+<li>Feedback and communications.</li>
+</ul>
+<p>Such information may contain personal data and will be processed according to the relevant service, purpose and applicable privacy requirements.</p>
+</section>
+<section class="policy-section" id="s4" aria-labelledby="h-s4">
+<h2 id="h-s4"><span class="sec-num">04</span><span>VexarGrid: Fleet and Operational Information</span></h2>
+<p>VexarGrid is a business-to-business mobility and fleet operations platform. In providing its services, VexarDrive may process personal and operational information on behalf of its business clients.</p>
+<p>Depending on the services provided, this may include:</p>
+<ul>
+<li>Personal and professional information relating to authorised users, drivers and other relevant personnel.</li>
+<li>Vehicle identification, assignment and operational information.</li>
+<li>Location, journey, movement and activity records.</li>
+<li>Operational performance information, alerts, reports and incident records.</li>
+<li>Account, administrative, technical and security information.</li>
+</ul>
+<p>This information is processed for purposes including providing and maintaining fleet-related services, supporting authorised operational activities, generating relevant reports and insights, ensuring service security and fulfilling applicable contractual or legal obligations.</p>
+<p>Certain services may require location processing while an application operates in the background. Such processing is subject to applicable permissions, lawful purposes and relevant privacy notices.</p>
+<p>Business clients generally determine the purposes and authorised scope of processing relating to their personnel and fleet operations. They are responsible for establishing appropriate legal authority, providing required notices and obtaining consent where applicable.</p>
+<p>VexarDrive processes client-controlled information in accordance with applicable agreements, lawful instructions and relevant data-protection requirements.</p>
+</section>
+<section class="policy-section" id="s5" aria-labelledby="h-s5">
+<h2 id="h-s5"><span class="sec-num">05</span><span>VexarGo: Personal Mobility Information</span></h2>
+<p>VexarGo is a consumer mobility application that processes personal and activity-related information to provide mobility services and associated user experiences.</p>
+<p>Depending on the services and features used, this may include:</p>
+<ul>
+<li>Account, profile and preference information.</li>
+<li>Location, journey, movement and travel-related information.</li>
+<li>Personal activity, usage and achievement records.</li>
+<li>Information relating to optional participation and user interactions.</li>
+<li>Device, technical and security information.</li>
+</ul>
+<p>This information may be used to provide requested services, maintain personal activity records, generate relevant insights, support user-selected participation, personalise available functionality, maintain service security and fulfil applicable legal obligations.</p>
+<p>Certain features may require location or activity information while the application operates in the background, subject to appropriate permissions and applicable privacy requirements.</p>
+<p>Where users choose to participate in shared or community-based activities, selected profile, activity or participation information may be visible to other users according to the applicable feature and privacy settings. Private journey histories and precise location information are not made publicly available solely because an individual uses VexarGo.</p>
+<p>VexarDrive processes personal information in accordance with applicable law, relevant user permissions and the privacy, retention and deletion practices described in this Policy.</p>
+</section>
+<section class="policy-section" id="s6" aria-labelledby="h-s6">
+<h2 id="h-s6"><span class="sec-num">06</span><span>Responsibility for Personal Data Processing</span></h2>
+<p>The legal responsibilities of VexarDrive and other organisations depend on the relevant processing activity.</p>
+<h3 id="s6-1">6.1. <span>VexarGrid</span></h3>
+<p>For fleet and personnel information processed on behalf of a business client, the client will generally act as the Data Fiduciary under applicable Indian data protection law.</p>
+<p>The business client ordinarily determines the purposes and authorised scope of processing.</p>
+<p>VexarDrive generally acts as a Data Processor for such client-directed activities, subject to the applicable contractual arrangements and documented instructions.</p>
+<p>VexarDrive may act independently as a Data Fiduciary for processing purposes it determines itself, including certain account-administration, billing, security, website and business-communication activities.</p>
+<h3 id="s6-2">6.2. <span>VexarGo</span></h3>
+<p>For the consumer VexarGo application, VexarDrive generally acts as the Data Fiduciary for personal information processed for purposes it determines, including account management, journey recording, personal insights and supported participation features.</p>
+<h3 id="s6-3">6.3. <span>Corporate Website</span></h3>
+<p>VexarDrive generally acts as the Data Fiduciary for information collected through corporate enquiries, website operations, business communications and related activities managed by the Company.</p>
+</section>
+<section class="policy-section" id="s7" aria-labelledby="h-s7">
+<h2 id="h-s7"><span class="sec-num">07</span><span>How We Use Personal Information</span></h2>
+<p>Depending on the relevant service, we may use personal information to:</p>
+<ul>
+<li>Create, authenticate and manage accounts.</li>
+<li>Provide requested products and services.</li>
+<li>Record and analyse relevant journeys or activities.</li>
+<li>Support fleet operations and reporting.</li>
+<li>Generate personal or operational insights.</li>
+<li>Manage user goals, challenges and achievements.</li>
+<li>Enable supported community interactions.</li>
+<li>Provide relevant environmental or mobility estimates.</li>
+<li>Deliver service notifications.</li>
+<li>Respond to enquiries and support requests.</li>
+<li>Maintain security and prevent misuse.</li>
+<li>Diagnose and resolve technical issues.</li>
+<li>Improve authorised products and services.</li>
+<li>Perform appropriately authorised analytics and automated processing.</li>
+<li>Manage business relationships and contractual obligations.</li>
+<li>Comply with applicable laws and regulatory requirements.</li>
+</ul>
+<p>We do not treat the technical availability of information as independent authorisation to process it for an unrelated purpose.</p>
+</section>
+<section class="policy-section" id="s8" aria-labelledby="h-s8">
+<h2 id="h-s8"><span class="sec-num">08</span><span>Lawful Basis for Processing</span></h2>
+<p>We process personal information only where a lawful basis or other legal authority exists under applicable law.</p>
+<p>Depending on the relevant activity and the legal requirements in force, this may include:</p>
+<ul>
+<li>Valid consent where required.</li>
+<li>A legitimate use expressly recognised under applicable law.</li>
+<li>Processing under lawful instructions from an authorised business client.</li>
+<li>Processing necessary to comply with applicable legal obligations.</li>
+<li>Other processing grounds or exceptions expressly permitted by law.</li>
+</ul>
+<p>Where consent is required, we will provide appropriate information about the personal data involved and its specified purposes.</p>
+<p>Consent for optional activities will not automatically be bundled with unrelated service functionality.</p>
+<p>Individuals may withdraw consent where applicable, subject to the consequences and lawful exceptions recognised by applicable law.</p>
+</section>
+<section class="policy-section" id="s9" aria-labelledby="h-s9">
+<h2 id="h-s9"><span class="sec-num">09</span><span>Device Permissions and Location Controls</span></h2>
+<p>Certain features may require access to device capabilities, including:</p>
+<ul>
+<li>Precise or approximate location.</li>
+<li>Background location.</li>
+<li>Motion or activity information.</li>
+<li>Notifications.</li>
+<li>Camera or photographs where user-selected functionality requires them.</li>
+<li>Other permissions relevant to available services.</li>
+</ul>
+<p>Permissions are requested through the relevant application and operating-system mechanisms.</p>
+<p>Granting a device permission does not replace additional privacy notices or consent required by applicable law.</p>
+<p>Users may manage device permissions through their operating-system settings.</p>
+<p>Restricting particular permissions may affect the availability or operation of relevant features.</p>
+</section>
+<section class="policy-section" id="s10" aria-labelledby="h-s10">
+<h2 id="h-s10"><span class="sec-num">10</span><span>Data Analytics and Automated Processing</span></h2>
+<p>VexarDrive may use appropriately authorised information to provide, evaluate, maintain and improve its products and services.</p>
+<p>Depending on the relevant service, automated processing may support mobility insights, operational analysis, personalisation and other authorised functionality.</p>
+<h3 id="s10-1">10.1. <span>Service-Related Analytics</span></h3>
+<p>Information may be processed to provide analytical or automated features requested or authorised by users and business clients.</p>
+<h3 id="s10-2">10.2. <span>Product Development and Improvement</span></h3>
+<p>We may use appropriately authorised information for service improvement, research and development, including through artificial intelligence and machine learning technologies.</p>
+<p>Personal information processed on behalf of VexarGrid clients will not automatically be reused for independent or cross-client model development.</p>
+<p>Such processing requires appropriate contractual authorisation, a lawful basis and any applicable privacy notices or consent.</p>
+<p>Personal information collected through VexarGo may be used for independently determined development purposes only where the intended processing is lawfully authorised and appropriately disclosed.</p>
+<h3 id="s10-3">10.3. <span>Anonymised Information</span></h3>
+<p>We may use genuinely anonymised information for authorised analytics, research and product improvement, subject to applicable contractual restrictions.</p>
+<p>Information that can reasonably identify an individual, directly or indirectly, continues to be treated as personal data.</p>
+<h3 id="s10-4">10.4. <span>Retention and Deletion</span></h3>
+<p>Personal information used for analytics or automated processing remains subject to applicable security, retention and deletion requirements.</p>
+<p>Where personal information must be erased, relevant deletion obligations will be applied to associated information and processing systems.</p>
+<p>Genuinely anonymised information may be retained where its continued use is permitted.</p>
+<p>External service providers are not authorised to use personal information for unrelated purposes without the necessary permissions and safeguards.</p>
+</section>
+<section class="policy-section" id="s11" aria-labelledby="h-s11">
+<h2 id="h-s11"><span class="sec-num">11</span><span>Sharing and Disclosure of Information</span></h2>
+<p>VexarDrive does not sell personal information as part of its business model.</p>
+<p>We may share information with appropriate recipients where necessary and lawfully permitted.</p>
+<h3 id="s11-1">11.1. <span>Business Clients</span></h3>
+<p>Information processed through VexarGrid may be accessible to authorised personnel of the relevant business client according to applicable roles, permissions and contractual arrangements.</p>
+<h3 id="s11-2">11.2. <span>Other Users and Communities</span></h3>
+<p>Where a VexarGo feature involves user-selected sharing or public participation, certain profile, achievement, activity or community information may be visible to other users.</p>
+<p>The relevant visibility conditions depend on the feature, participation rules and available privacy settings.</p>
+<p>Private location history will not be made publicly visible solely because a user maintains an account or participates in a community.</p>
+<h3 id="s11-3">11.3. <span>Service Providers</span></h3>
+<p>We may engage service providers supporting:</p>
+<ul>
+<li>Hosting and data storage.</li>
+<li>Authentication and account management.</li>
+<li>Mapping and location-related services.</li>
+<li>Communications and notifications.</li>
+<li>Website or application analytics.</li>
+<li>Customer support.</li>
+<li>Security and technical operations.</li>
+<li>Other necessary service functions.</li>
+</ul>
+<p>Such providers may process personal information only for appropriately authorised purposes, subject to applicable confidentiality, contractual and security requirements.</p>
+<h3 id="s11-4">11.4. <span>Legal and Regulatory Disclosures</span></h3>
+<p>We may disclose information where required by applicable law, a valid judicial order, lawful regulatory direction or another legally recognised obligation.</p>
+<h3 id="s11-5">11.5. <span>Business Transactions</span></h3>
+<p>Information may be disclosed or transferred as part of a lawful merger, acquisition, restructuring or other business transaction, subject to applicable legal, confidentiality and data-protection requirements.</p>
+</section>
+<section class="policy-section" id="s12" aria-labelledby="h-s12">
+<h2 id="h-s12"><span class="sec-num">12</span><span>Publicly Shared Information</span></h2>
+<p>Certain VexarGo features may allow users to share information with other users or communities.</p>
+<p>Depending on the applicable settings, this may include:</p>
+<ul>
+<li>Display name.</li>
+<li>Profile photograph.</li>
+<li>Shared achievements.</li>
+<li>Selected activity statistics.</li>
+<li>Challenge rankings.</li>
+<li>Community contributions.</li>
+</ul>
+<p>Information intentionally shared publicly may be viewed or copied by other individuals.</p>
+<p>Users may be able to modify visibility settings, remove content or discontinue participation through available controls.</p>
+<p>Where required by applicable law or platform policy, personal content associated with a deleted account will be removed or appropriately handled.</p>
+<p>We may not be able to recover information independently copied or redistributed outside systems under our control.</p>
+</section>
+<section class="policy-section" id="s13" aria-labelledby="h-s13">
+<h2 id="h-s13"><span class="sec-num">13</span><span>Data Security</span></h2>
+<p>We maintain reasonable technical, organisational and administrative safeguards appropriate to the personal information processed and relevant legal requirements.</p>
+<p>These safeguards may include:</p>
+<ul>
+<li>Measures to protect stored and transmitted information.</li>
+<li>Authentication and access controls.</li>
+<li>Restrictions on access to personal information.</li>
+<li>Monitoring and security records.</li>
+<li>Measures supporting service availability and recovery.</li>
+<li>Security incident detection and response.</li>
+<li>Confidentiality requirements.</li>
+<li>Appropriate controls for service providers.</li>
+</ul>
+<p>We review security practices according to relevant risks, operational requirements and applicable laws.</p>
+<p>While we take reasonable measures to protect information, no electronic system or method of transmission can be guaranteed to be entirely secure.</p>
+<p>Users are encouraged to protect their credentials and report suspected unauthorised account activity.</p>
+</section>
+<section class="policy-section" id="s14" aria-labelledby="h-s14">
+<h2 id="h-s14"><span class="sec-num">14</span><span>Data Retention</span></h2>
+<p>We retain personal information only for as long as necessary for the relevant lawful purpose or for another period permitted or required under applicable law.</p>
+<p>Retention periods depend on the information involved, the relevant product, the purpose of processing and applicable contractual or legal requirements.</p>
+<h3 id="s14-1">14.1. <span>Website and Business Information</span></h3>
+<p>Enquiry and business-contact information may be retained as necessary to respond to communications, manage relevant business relationships and meet applicable recordkeeping requirements.</p>
+<h3 id="s14-2">14.2. <span>VexarGrid Information</span></h3>
+<p>Client-related account, personnel, vehicle and operational information is retained according to applicable client agreements, authorised purposes, retention schedules and legal requirements.</p>
+<p>This may include account records, trip information, operational reports, alerts, incident records and related activity.</p>
+<p>Personal information will be deleted or anonymised when continued identifiable retention is no longer lawfully justified.</p>
+<h3 id="s14-3">14.3. <span>VexarGo Information</span></h3>
+<p>VexarGo account information, journey history, preferences, activity records and participation information may be retained while necessary for the relevant authorised service.</p>
+<p>Following account deletion, associated personal information will be deleted or otherwise handled in accordance with applicable legal requirements and lawful retention exceptions.</p>
+<h3 id="s14-4">14.4. <span>Location Information</span></h3>
+<p>Precise location records receive particular consideration because they may reveal an individual's movements and remain identifiable after direct account identifiers are removed.</p>
+<p>Such information will be subject to appropriate retention, deletion or anonymisation requirements.</p>
+<h3 id="s14-5">14.5. <span>Legal and Security Retention</span></h3>
+<p>Certain information may be retained where required or permitted for legal obligations, valid claims, investigations, fraud prevention, cybersecurity or other recognised purposes.</p>
+<p>Any continued identifiable retention must have an appropriate justification and applicable retention limits.</p>
+<h3 id="s14-6">14.6. <span>Backups</span></h3>
+<p>Information contained in backups is managed through applicable backup-retention and deletion procedures.</p>
+<p>Where necessary, deletion requirements will be reapplied following a restoration to prevent unnecessary reintroduction of deleted personal information.</p>
+<h3 id="s14-7">14.7. <span>Anonymised Information</span></h3>
+<p>Genuinely anonymised information may be retained for permitted reporting, analytics, research and product improvement, subject to applicable contractual restrictions.</p>
+<p>Information that remains reasonably identifiable continues to be treated as personal data.</p>
+</section>
+<section class="policy-section" id="s15" aria-labelledby="h-s15">
+<h2 id="h-s15"><span class="sec-num">15</span><span>Account Deletion and Personal Data Erasure</span></h2>
+<p>We provide account-deletion and personal-data request mechanisms according to the relevant product, applicable law and platform requirements.</p>
+<h3 id="s15-1">15.1. <span>VexarGrid Account Deletion</span></h3>
+<p>Deletion of an individual VexarGrid account is intended to remove the user's account, authentication information, personal profile and unnecessary identity associations.</p>
+<p>Certain operational fleet records may remain where continued retention is permitted under applicable law and relevant platform requirements.</p>
+<p>Where continued personal identification is not justified, such records will be deleted or appropriately anonymised.</p>
+<p>Deleting an individual account does not automatically delete the business client's entire fleet organisation or operational records.</p>
+<h3 id="s15-2">15.2. <span>VexarGo Account Deletion</span></h3>
+<p>Deleting a VexarGo account is intended to remove the account and associated personal information, including applicable profile information, journey history, activity records, participation information and user-generated content.</p>
+<p>Information that must lawfully be retained may remain for the necessary period, subject to appropriate restrictions.</p>
+<p>Genuinely anonymised information may be retained where permitted.</p>
+<h3 id="s15-3">15.3. <span>How to Request Deletion</span></h3>
+<p>Where an application supports account creation, an in-app account-deletion mechanism will be provided as required by applicable platform policies.</p>
+<p>Users may also contact:</p>
+<p><strong><a href="mailto:contact@vexartech.in">contact@vexartech.in</a></strong></p>
+<p>Subject: <strong>Account Deletion Request</strong></p>
+<p>The request should identify the relevant product and account.</p>
+<p>We may require reasonable identity verification to protect accounts and prevent unauthorised deletion.</p>
+<p>Where information is controlled by a VexarGrid business client, we may coordinate the request with that organisation.</p>
+<p>If completion requires additional time, users will be informed as appropriate and notified when the deletion process is completed.</p>
+<h3 id="s15-4">15.4. <span>Deletion Exceptions</span></h3>
+<p>Certain personal information may be retained where applicable law requires or otherwise permits continued processing, subject to relevant platform requirements.</p>
+<p>Such exceptions will not be used to maintain active accounts or retain personal information indefinitely without lawful justification.</p>
+</section>
+<section class="policy-section" id="s16" aria-labelledby="h-s16">
+<h2 id="h-s16"><span class="sec-num">16</span><span>Privacy Rights and User Choices</span></h2>
+<p>Subject to applicable law, individuals may have rights concerning their personal information, including:</p>
+<ul>
+<li>Accessing information about relevant personal-data processing.</li>
+<li>Requesting correction of inaccurate information.</li>
+<li>Requesting completion or updating of relevant records.</li>
+<li>Requesting erasure where legally applicable.</li>
+<li>Withdrawing consent where processing relies on consent.</li>
+<li>Raising privacy-related grievances.</li>
+<li>Exercising other rights recognised under applicable law, including nomination rights when operative.</li>
+</ul>
+<p>Requests may be subject to identity verification and lawful exceptions.</p>
+<p>Where VexarDrive processes information on behalf of a VexarGrid business client, the client may be responsible for determining and responding to the request.</p>
+<p>We will provide appropriate assistance according to our legal and contractual obligations.</p>
+<p>Users may also manage available application privacy settings, communication preferences and device permissions.</p>
+</section>
+<section class="policy-section" id="s17" aria-labelledby="h-s17">
+<h2 id="h-s17"><span class="sec-num">17</span><span>Consent and Withdrawal</span></h2>
+<p>Where processing requires consent, we will provide appropriate information about the personal data involved and the specified processing purpose.</p>
+<p>Consent-based processing will be subject to applicable transparency, choice and withdrawal requirements.</p>
+<p>Users may withdraw consent through supported product controls or by contacting the appropriate privacy contact.</p>
+<p>Withdrawal may affect features that depend on the relevant processing.</p>
+<p>Withdrawal does not automatically invalidate processing previously undertaken lawfully or prohibit retention under an applicable legal exception.</p>
+<p>Marketing communications may be unsubscribed from separately from necessary service communications.</p>
+</section>
+<section class="policy-section" id="s18" aria-labelledby="h-s18">
+<h2 id="h-s18"><span class="sec-num">18</span><span>Cookies and Website Analytics</span></h2>
+<p>Our website may use cookies and similar technologies to support functionality, maintain security and understand website activity.</p>
+<h3 id="s18-1">18.1. <span>Essential Technologies</span></h3>
+<p>Essential cookies and similar storage may be used for website functionality, navigation, security and session management.</p>
+<h3 id="s18-2">18.2. <span>Analytics Technologies</span></h3>
+<p>Where enabled, analytics technologies may process information concerning website visits, navigation, interactions, general traffic sources and technical performance.</p>
+<p>Such information is used to evaluate and improve the website and associated services.</p>
+<h3 id="s18-3">18.3. <span>Cookie Preferences</span></h3>
+<p>Visitors may manage cookies through available website controls or browser settings.</p>
+<p>Where legally required, non-essential tracking will be subject to the appropriate consent mechanism.</p>
+<p>Disabling certain technologies may affect some website functions.</p>
+</section>
+<section class="policy-section" id="s19" aria-labelledby="h-s19">
+<h2 id="h-s19"><span class="sec-num">19</span><span>Communications and Notifications</span></h2>
+<p>We may send communications relating to:</p>
+<ul>
+<li>Account registration and verification.</li>
+<li>Security and authentication.</li>
+<li>Service availability.</li>
+<li>Operational notifications.</li>
+<li>Account and activity updates.</li>
+<li>Challenge or community participation, where applicable.</li>
+<li>Customer support.</li>
+<li>Product or policy updates.</li>
+<li>Other service-related matters.</li>
+</ul>
+<p>Users may manage optional communications through available account settings, device permissions or unsubscribe mechanisms.</p>
+<p>Promotional communications will be handled separately from necessary service notifications and in accordance with applicable legal requirements.</p>
+</section>
+<section class="policy-section" id="s20" aria-labelledby="h-s20">
+<h2 id="h-s20"><span class="sec-num">20</span><span>Children&#x27;s Privacy</span></h2>
+<p>VexarGo's general consumer and community services are intended for individuals aged 18 years or older, unless a separately authorised offering is introduced with appropriate safeguards.</p>
+<p>We do not knowingly permit the unauthorised collection or processing of children's personal information.</p>
+<p>Where VexarGrid is used in settings involving children, such as school transportation, any processing of identifiable children's information must comply with applicable legal requirements, including parental consent where required.</p>
+<p>Additional restrictions and safeguards may apply to children's personal information.</p>
+<p>If we become aware that personal information relating to a child has been collected without the necessary legal authority, we will take appropriate remedial action.</p>
+</section>
+<section class="policy-section" id="s21" aria-labelledby="h-s21">
+<h2 id="h-s21"><span class="sec-num">21</span><span>International Data Processing and Transfers</span></h2>
+<p>Personal information may be processed or stored in India or other jurisdictions where authorised service providers operate.</p>
+<p>Any international processing or transfer will be subject to applicable Indian law, relevant restrictions and appropriate safeguards.</p>
+<p>Where contractual arrangements establish particular hosting or processing requirements, those arrangements will also apply.</p>
+<p>We will provide additional information about processing locations or transfers where legally required.</p>
+</section>
+<section class="policy-section" id="s22" aria-labelledby="h-s22">
+<h2 id="h-s22"><span class="sec-num">22</span><span>Third-Party Websites and Services</span></h2>
+<p>Our website and applications may contain links to external services that are independently operated by third parties.</p>
+<p>We are not responsible for the privacy practices of those independent services.</p>
+<p>Users should review the relevant privacy notices before providing information to external websites or applications.</p>
+<p>Where third-party services are integrated into our products, applicable processing arrangements will be subject to appropriate contractual, privacy and security requirements.</p>
+</section>
+<section class="policy-section" id="s23" aria-labelledby="h-s23">
+<h2 id="h-s23"><span class="sec-num">23</span><span>Data Breaches and Security Incidents</span></h2>
+<p>Where a security incident involving personal information occurs, we will take appropriate steps to assess, investigate, contain and remediate the incident.</p>
+<p>Where required by applicable law, we will notify affected individuals, relevant business clients or competent authorities.</p>
+<p>Incident response, preservation of records and regulatory reporting will be undertaken according to applicable legal requirements.</p>
+</section>
+<section class="policy-section" id="s24" aria-labelledby="h-s24">
+<h2 id="h-s24"><span class="sec-num">24</span><span>Privacy Complaints and Grievance Redressal</span></h2>
+<p>Individuals may contact VexarDrive regarding:</p>
+<ul>
+<li>Personal-data collection or processing.</li>
+<li>Location information.</li>
+<li>Account information.</li>
+<li>Correction or deletion requests.</li>
+<li>Consent withdrawal.</li>
+<li>Community privacy concerns.</li>
+<li>Unauthorised disclosures.</li>
+<li>Security concerns.</li>
+<li>Other privacy-related complaints.</li>
+</ul>
+<p>We will review and respond to requests and grievances within the periods required by applicable law.</p>
+<p>Where a request concerns information controlled by a VexarGrid business client, we may coordinate with the relevant organisation or direct the individual to its designated privacy contact.</p>
+<p>Individuals may pursue further remedies through applicable statutory or regulatory mechanisms.</p>
+</section>
+<section class="policy-section" id="s25" aria-labelledby="h-s25">
+<h2 id="h-s25"><span class="sec-num">25</span><span>Changes to This Privacy Policy</span></h2>
+<p>We may update this Privacy Policy to reflect changes in our products, services, information-processing practices, applicable laws or organisational requirements.</p>
+<p>Updated versions will be published on our website with a revised date.</p>
+<p>Where material changes require additional notice or consent, we will provide the appropriate information or mechanism in accordance with applicable law.</p>
+</section>
+<section class="policy-section" id="s26" aria-labelledby="h-s26">
+<h2 id="h-s26"><span class="sec-num">26</span><span>Contact Information</span></h2>
+<p>For privacy-related questions, requests or grievances, please contact:</p>
+<p><strong>VexarDrive Technologies Private Limited</strong></p>
+<p>Website: <a href="https://vexartech.in" rel="noopener">https://vexartech.in</a></p>
+<p>Email: <a href="mailto:contact@vexartech.in">contact@vexartech.in</a></p>
+<p>Registered/Correspondence Address: VexarDrive Technologies Private Limited, Prestige Atlanta, 80 Feet Road, Koramangala 3rd Block, Koramangala, Bengaluru, Karnataka 560034</p>
+<p><strong>Privacy and Grievance Officer</strong></p>
+<p>Name: Dharshini N T</p>
+<p>Designation: Chief Marketing Officer</p>
+<p>Email: <a href="mailto:contact@vexartech.in">contact@vexartech.in</a></p>
+<p>We will maintain appropriate privacy contact and grievance-redressal arrangements in accordance with applicable requirements.</p>
+</section>
+<section class="policy-section" id="s27" aria-labelledby="h-s27">
+<h2 id="h-s27"><span class="sec-num">27</span><span>Applicable Law</span></h2>
+<p>This Privacy Policy is subject to applicable laws of India, including:</p>
+<ul>
+<li>The Information Technology Act, 2000.</li>
+<li>Applicable Information Technology Rules.</li>
+<li>The Digital Personal Data Protection Act, 2023, to the extent its relevant provisions are in force.</li>
+<li>The Digital Personal Data Protection Rules, 2025, to the extent their relevant provisions are in force.</li>
+<li>Other applicable privacy, data-protection and cybersecurity requirements.</li>
+</ul>
+<p>Nothing in this Policy limits any statutory right that cannot lawfully be waived.</p>
+</section>
+
+          </article>
+
+          <aside class="cta-panel" aria-labelledby="cta-title">
+            <div>
+              <h2 id="cta-title">Questions about your privacy?</h2>
+              <p>For privacy-related questions, requests or grievances, write to our Privacy and Grievance Officer.</p>
+            </div>
+            <a class="button light" href="mailto:contact@vexartech.in">Email us <span class="asset-icon" style="--asset-icon:url('assets/grid-icons/ArrowUpRight.svg')" aria-hidden="true"></span></a>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
